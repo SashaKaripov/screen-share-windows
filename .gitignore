@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+dist*/
+*.spec
+_vi.txt
+icon.ico
+url.txt
+err.log
